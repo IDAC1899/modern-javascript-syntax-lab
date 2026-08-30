@@ -163,6 +163,8 @@ console.log(fruitsAndVegetables);
 const morePizzaToppings = ['Cheese', 'Sauce'];
 
 // Your code here:
+const uncontroversialPizzaToppings = [...morePizzaToppings];
+console.log(uncontroversialPizzaToppings);
 
 
 

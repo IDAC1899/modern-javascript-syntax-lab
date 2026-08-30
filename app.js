@@ -108,3 +108,9 @@ console.log(myCar);
 // d. Console log the `userProfile` object to see the result.
 //
 // Your code here:
+const propertyName = 'username';
+const userProfile = {
+  [propertyName]: 'john_doe'
+};
+
+console.log(userProfile);

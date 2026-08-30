@@ -150,3 +150,14 @@ const pizza = 'tasty';
 // Your code here:
 console.log(pizza === 'tasty' ? 'yum' : 'yuck');
 
+// ! Exercise 10: Boolean gates
+// 10.1: Set language
+const localLangConfig = null; // Change to 'es', 'fr', etc., or leave it `null`.
+const lang = localLangConfig || 'en';
+console.log(lang);
+
+// 10.2: Set website theme
+const savedUserTheme = null; // Change to 'dark', etc., or leave it `null`.
+const theme = savedUserTheme || 'light';
+console.log(theme);
+

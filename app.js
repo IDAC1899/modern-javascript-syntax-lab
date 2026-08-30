@@ -58,6 +58,10 @@ console.log(petsArray[1]);
 const pizzaToppings = ['Pineapple', 'Olives', 'Anchovies'];
 
 // Your code here:
+const [firstIngredient, secondIngredient] = pizzaToppings;
+
+console.log(firstIngredient);
+console.log(secondIngredient);
 
 
 
